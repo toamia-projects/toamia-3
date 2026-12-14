@@ -787,23 +787,7 @@
       const iconUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgIcon);
       document.getElementById('apple-touch-icon').href = iconUrl;
 
-      const manifest = {
-        name: "טועמיה — התוועדות שירים, ניגונים וחמין",
-        short_name: "טועמיה",
-        description: "כרטיסים, סורק כניסה וניהול מוזמנים בזמן אמת",
-        start_url: window.location.href,
-        display: "standalone",
-        background_color: "#faf8f5",
-        theme_color: "#1c1917",
-        dir: "rtl",
-        lang: "he",
-        icons: [
-          { src: iconUrl, sizes: "192x192", type: "image/svg+xml", purpose: "any maskable" },
-          { src: iconUrl, sizes: "512x512", type: "image/svg+xml", purpose: "any maskable" }
-        ]
-      };
-      const manifestBlob = new Blob([JSON.stringify(manifest)], { type: 'application/json' });
-      document.getElementById('pwa-manifest').href = URL.createObjectURL(manifestBlob);
+      document.getElementById('pwa-manifest').href = './manifest.json';
 
       // Register lightweight Service Worker via Blob URL when served over HTTP/HTTPS
       if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
