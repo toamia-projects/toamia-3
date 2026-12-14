@@ -1,0 +1,18 @@
+{
+  "name": "טועמיה — התוועדות שירים, ניגונים וחמין",
+  "short_name": "טועמיה",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf8f5",
+  "theme_color": "#1c1917",
+  "dir": "rtl",
+  "lang": "he",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
